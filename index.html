@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linux SMA • Grupo de Usuarios de Linux en San Miguel de Allende</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <svg viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg" aria-label="Tux">
+      <ellipse cx="100" cy="210" rx="65" ry="12" fill="#64748b" opacity="0.4"></ellipse>
+      <path d="M 45 190 C 20 190 15 212 40 215 C 65 218 75 200 65 190 Z" fill="#f59e0b"></path>
+      <path d="M 155 190 C 180 190 185 212 160 215 C 135 218 125 200 135 190 Z" fill="#f59e0b"></path>
+      <path d="M 100 20 C 55 20 40 65 40 120 C 40 175 50 198 100 198 C 150 198 160 175 160 120 C 160 65 145 20 100 20 Z" fill="#1e293b"></path>
+      <path d="M 100 80 C 70 80 60 110 60 145 C 60 180 75 192 100 192 C 125 192 140 180 140 145 C 140 110 130 80 100 80 Z" fill="#ffffff"></path>
+      <ellipse cx="83" cy="52" rx="13" ry="17" fill="#ffffff"></ellipse>
+      <ellipse cx="117" cy="52" rx="13" ry="17" fill="#ffffff"></ellipse>
+      <ellipse cx="86" cy="52" rx="5" ry="7" fill="#0f172a"></ellipse>
+      <ellipse cx="114" cy="52" rx="5" ry="7" fill="#0f172a"></ellipse>
+      <path d="M 80 62 C 80 62 100 58 120 62 C 122 72 110 84 100 84 C 90 84 78 72 80 62 Z" fill="#f59e0b"></path>
+    </svg>
+        <span>Linux SMA</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active" data-i18n="nav_home">Inicio</a>
+        <a href="start.html"  data-i18n="nav_start">Empezando</a>
+        <a href="resources.html"  data-i18n="nav_resources">Recursos</a>
+        <a href="news.html"  data-i18n="nav_news">Noticias</a>
+        <a href="flyer.html"  data-i18n="nav_flyer">Flyer / Reunión</a>
+      </div>
+      <div class="nav-controls">
+        <button id="langToggle" class="pill-btn" title="Switch Language / Cambiar Idioma">
+          🌐 <span id="langLabel">EN</span>
+        </button>
+        <button id="themeToggle" class="pill-btn" title="Cambiar tema claro/oscuro">
+          <span id="themeIcon">☀️</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-subnav">
+    <a href="index.html" class="active" data-i18n="nav_home">Inicio</a>
+    <a href="start.html"  data-i18n="nav_start">Empezando</a>
+    <a href="resources.html"  data-i18n="nav_resources">Recursos</a>
+    <a href="news.html"  data-i18n="nav_news">Noticias</a>
+    <a href="flyer.html"  data-i18n="nav_flyer">Flyer / Reunión</a>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <div class="event-pill">
+        <span class="pulse-dot"></span>
+        <span data-i18n="hero_badge">Próxima reunión: 16 de Diciembre • San Miguel de Allende</span>
+      </div>
+      <h1 data-i18n="hero_title">Linux SMA<br>Grupo de Usuarios de Linux</h1>
+      <p class="lead" data-i18n="hero_subtitle">
+        Linux es una alternativa gratuita al sistema operativo Windows de Microsoft y es muy utilizado por los profesionales de las tecnologías de la información en todo el mundo. Linux SMA es un grupo de usuarios de San Miguel de Allende dedicado a ayudar a los usuarios cotidianos a descubrir cómo puede satisfacer sus necesidades.
+      </p>
+      <div class="hero-actions">
+        <a href="flyer.html" class="btn-primary" data-i18n="cta_meetup">Ver detalles de la reunión (16 Dic)</a>
+        <a href="start.html" class="btn-secondary" data-i18n="cta_start">Guía: Empezando con Linux</a>
+      </div>
+      <div class="privacy-badge">
+        <span>🛡️</span>
+        <span data-i18n="privacy_note">Cero rastreadores • Cero cookies de terceros</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="why_title">¿Por qué considerar Linux?</h2>
+        <p data-i18n="why_desc">Una alternativa gratuita, segura y flexible para los usuarios cotidianos en San Miguel de Allende.</p>
+      </div>
+
+      <div class="bento-grid">
+        <div class="card col-7">
+          <div class="card-icon">⚡</div>
+          <h3 data-i18n="c1_t">Extiende la vida útil de laptops usadas</h3>
+          <p data-i18n="c1_d">
+            Muchas versiones diferentes son excelentes para los usuarios cotidianos que buscan una computadora portátil usada de bajo costo o quieren extender la vida de una máquina vieja que se vuelve cada vez más lenta. Incluso un sistema nuevo puede evitar el alto costo de las licencias.
+          </p>
+        </div>
+
+        <div class="card col-5">
+          <div class="card-icon">$0</div>
+          <h3 data-i18n="c2_t">Gratuito y con soporte en Español e Inglés</h3>
+          <p data-i18n="c2_d">
+            A diferencia de Windows, Linux es gratuito y recibe respaldo de una comunidad de millones de personas en todo el mundo. Es muy fácil cambiar de idioma entre el español y el inglés, lo que resulta útil aquí en San Miguel de Allende.
+          </p>
+        </div>
+
+        <div class="card col-6">
+          <div class="card-icon">&gt;_</div>
+          <h3 data-i18n="quiz_t">¿Qué distribución me conviene?</h3>
+          <p data-i18n="quiz_d">Selecciona el perfil de tu equipo para ver una recomendación:</p>
+          <div class="quiz-options">
+            <button class="quiz-btn selected" onclick="selectDistro('modern', this)" data-i18n="q_modern">Laptop moderna / Uso general</button>
+            <button class="quiz-btn" onclick="selectDistro('old', this)" data-i18n="q_old">Laptop antigua con pocos recursos</button>
+            <button class="quiz-btn" onclick="selectDistro('win', this)" data-i18n="q_win">Acostumbrado a Windows</button>
+          </div>
+          <div id="distroOutput" class="distro-result">
+            <strong>Ubuntu Desktop:</strong> La opción que recomendamos por su facilidad de uso, excelente documentación y soporte.
+          </div>
+        </div>
+
+        <div class="card col-6">
+          <div class="card-icon">🔒</div>
+          <h3 data-i18n="c4_t">Seguridad y herramientas incluidas</h3>
+          <p data-i18n="c4_d">
+            Muchos usuarios piensan que es un sistema difícil sólo para expertos, pero la verdad es que es fácil de usar, incluye <strong>LibreOffice</strong> y es más seguro que Windows contra virus y malware.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="meetup-card">
+        <div>
+          <span class="event-pill" style="margin-bottom: 10px;" data-i18n="meetup_pill">Unidos en Amistad • United in Friendship</span>
+          <h3 style="font-size: 1.4rem; margin-bottom: 8px;" data-i18n="meetup_t">Próxima Reunión Linux SMA — 16 de Diciembre</h3>
+          <p style="color: var(--text-secondary); max-width: 560px;" data-i18n="meetup_d">
+            Acompáñanos en nuestra próxima reunión en San Miguel de Allende para resolver dudas, conocer otras personas interesadas en Linux o recibir ayuda con tu laptop.
+          </p>
+          <div class="meetup-meta">
+            <span data-i18n="meetup_meta_date">📅 16 Dic 2026 • 4:00 PM</span>
+            <span data-i18n="meetup_meta_loc">📍 Geek & Coffee, SMA</span>
+            <span>🌐 Español / English</span>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+          <button class="btn-primary" onclick="downloadICS()" data-i18n="btn_ics">📅 Guardar en Calendario (.ics)</button>
+          <a href="news.html" class="btn-secondary" data-i18n="nav_news">Noticias</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="container">
+    <p data-i18n="footer_copy">&copy; 2026 Richard Trimble &bull; Actualizado por Richard Trimble y EMT</p>
+    <p data-i18n="footer_tux">Imagen de Tux por <a href="https://en.wikipedia.org/wiki/Tux_(mascot)" target="_blank" rel="noopener">Larry Ewing, Simon Budig y Garrett LeSage</a> (Wikipedia).</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

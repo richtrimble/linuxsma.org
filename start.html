@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empezando • Linux SMA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <svg viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg" aria-label="Tux">
+      <ellipse cx="100" cy="210" rx="65" ry="12" fill="#64748b" opacity="0.4"></ellipse>
+      <path d="M 45 190 C 20 190 15 212 40 215 C 65 218 75 200 65 190 Z" fill="#f59e0b"></path>
+      <path d="M 155 190 C 180 190 185 212 160 215 C 135 218 125 200 135 190 Z" fill="#f59e0b"></path>
+      <path d="M 100 20 C 55 20 40 65 40 120 C 40 175 50 198 100 198 C 150 198 160 175 160 120 C 160 65 145 20 100 20 Z" fill="#1e293b"></path>
+      <path d="M 100 80 C 70 80 60 110 60 145 C 60 180 75 192 100 192 C 125 192 140 180 140 145 C 140 110 130 80 100 80 Z" fill="#ffffff"></path>
+      <ellipse cx="83" cy="52" rx="13" ry="17" fill="#ffffff"></ellipse>
+      <ellipse cx="117" cy="52" rx="13" ry="17" fill="#ffffff"></ellipse>
+      <ellipse cx="86" cy="52" rx="5" ry="7" fill="#0f172a"></ellipse>
+      <ellipse cx="114" cy="52" rx="5" ry="7" fill="#0f172a"></ellipse>
+      <path d="M 80 62 C 80 62 100 58 120 62 C 122 72 110 84 100 84 C 90 84 78 72 80 62 Z" fill="#f59e0b"></path>
+    </svg>
+        <span>Linux SMA</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html"  data-i18n="nav_home">Inicio</a>
+        <a href="start.html" class="active" data-i18n="nav_start">Empezando</a>
+        <a href="resources.html"  data-i18n="nav_resources">Recursos</a>
+        <a href="news.html"  data-i18n="nav_news">Noticias</a>
+        <a href="flyer.html"  data-i18n="nav_flyer">Flyer / Reunión</a>
+      </div>
+      <div class="nav-controls">
+        <button id="langToggle" class="pill-btn" title="Switch Language / Cambiar Idioma">
+          🌐 <span id="langLabel">EN</span>
+        </button>
+        <button id="themeToggle" class="pill-btn" title="Cambiar tema claro/oscuro">
+          <span id="themeIcon">☀️</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-subnav">
+    <a href="index.html"  data-i18n="nav_home">Inicio</a>
+    <a href="start.html" class="active" data-i18n="nav_start">Empezando</a>
+    <a href="resources.html"  data-i18n="nav_resources">Recursos</a>
+    <a href="news.html"  data-i18n="nav_news">Noticias</a>
+    <a href="flyer.html"  data-i18n="nav_flyer">Flyer / Reunión</a>
+  </div>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="event-pill" data-i18n="start_badge">Guía para usuarios nuevos de Ubuntu</span>
+      <h1 data-i18n="start_title">Empezando con tu computadora Linux</h1>
+      <p class="lead" data-i18n="start_lead">
+        Has conseguido una computadora portátil vieja y alguien ha instalado Ubuntu en ella. Si eres usuario de Windows o Mac, quizás te preguntes por dónde empezar.
+      </p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="bento-grid">
+        <div class="card col-6">
+          <div class="card-icon">01</div>
+          <h3 data-i18n="s1_t">1. Conoce el Tablero (Dock) y la Ayuda de Ubuntu</h3>
+          <p data-i18n="s1_d">
+            Al iniciar sesión verás el tablero en el lado izquierdo con las aplicaciones más utilizadas: Firefox, Archivos, LibreOffice y Configuración. En la parte inferior izquierda está el menú de aplicaciones y el icono azul de <strong>Ayuda (?)</strong> con la guía oficial de Ubuntu.
+          </p>
+          <div class="ui-diagram" title="Esquema visual del escritorio Ubuntu">
+            <svg viewBox="0 0 360 190" width="100%" xmlns="http://www.w3.org/2000/svg">
+              <rect x="0" y="0" width="360" height="190" rx="8" fill="#18181b" stroke="#3f3f46"/>
+              <rect x="0" y="0" width="360" height="18" rx="4" fill="#09090b"/>
+              <text x="12" y="12" fill="#a1a1aa" font-size="9" font-family="sans-serif">Actividades</text>
+              <text x="165" y="12" fill="#f4f4f5" font-size="9" font-family="sans-serif">16 Dic</text>
+              <circle cx="342" cy="9" r="4" fill="#38bdf8"/>
+              <rect x="4" y="22" width="28" height="164" rx="6" fill="#27272a"/>
+              <circle cx="18" cy="38" r="8" fill="#f97316"/>
+              <circle cx="18" cy="62" r="8" fill="#3b82f6"/>
+              <circle cx="18" cy="86" r="8" fill="#22c55e"/>
+              <circle cx="18" cy="110" r="8" fill="#eab308"/>
+              <circle cx="18" cy="146" r="9" fill="#0284c7" stroke="#7dd3fc" stroke-width="1.5"/>
+              <text x="15" y="150" fill="#ffffff" font-size="11" font-weight="bold" font-family="sans-serif">?</text>
+              <rect x="48" y="132" width="195" height="28" rx="6" fill="#0f172a" stroke="#0284c7"/>
+              <text x="58" y="149" fill="#7dd3fc" font-size="10" font-family="sans-serif">← Guía oficial de Ubuntu (?)</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="card col-6">
+          <div class="card-icon">02</div>
+          <h3 data-i18n="s2_t">2. Cambia tu contraseña inicial</h3>
+          <p data-i18n="s2_d">Si la persona que instaló Ubuntu configuró una contraseña temporal, cámbiala por una propia siguiendo estos pasos:</p>
+          <ol>
+            <li data-i18n="s2_l1">Haz clic en los iconos de la esquina superior derecha para abrir el menú del sistema y selecciona <strong>Configuración</strong>.</li>
+            <li data-i18n="s2_l2">En el panel izquierdo de Configuración, selecciona <strong>Usuarios</strong>.</li>
+            <li data-i18n="s2_l3">Haz clic en el botón <strong>Desbloquear...</strong> en la esquina superior derecha e ingresa la contraseña temporal.</li>
+            <li data-i18n="s2_l4">Haz clic en la fila de <strong>Contraseña</strong> para escribir y confirmar tu nueva contraseña personal.</li>
+          </ol>
+        </div>
+
+        <div class="card col-6">
+          <div class="card-icon">03</div>
+          <h3 data-i18n="s3_t">3. Cómo instalar aplicaciones</h3>
+          <p data-i18n="s3_d">
+            Usa <strong>Ubuntu Software</strong> (el icono de la maleta naranja en el tablero) para explorar, buscar e instalar aplicaciones gratuitas como Zoom, VLC, GIMP o navegadores alternativos con un clic.
+          </p>
+        </div>
+
+        <div class="card col-6">
+          <div class="card-icon">04</div>
+          <h3 data-i18n="s4_t">4. ¿Necesito un programa antivirus?</h3>
+          <p data-i18n="s4_d">
+            En general no necesitas comprar ni instalar antivirus comerciales como en Windows, ya que Linux cuenta con una arquitectura de permisos sólida y repositorios oficiales verificados. Mantén las actualizaciones del sistema activadas y usa contraseñas seguras.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="container">
+    <p data-i18n="footer_copy">&copy; 2026 Richard Trimble &bull; Actualizado por Richard Trimble y EMT</p>
+    <p data-i18n="footer_tux">Imagen de Tux por <a href="https://en.wikipedia.org/wiki/Tux_(mascot)" target="_blank" rel="noopener">Larry Ewing, Simon Budig y Garrett LeSage</a> (Wikipedia).</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

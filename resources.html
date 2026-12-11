@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recursos • Linux SMA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <svg viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg" aria-label="Tux">
+      <ellipse cx="100" cy="210" rx="65" ry="12" fill="#64748b" opacity="0.4"></ellipse>
+      <path d="M 45 190 C 20 190 15 212 40 215 C 65 218 75 200 65 190 Z" fill="#f59e0b"></path>
+      <path d="M 155 190 C 180 190 185 212 160 215 C 135 218 125 200 135 190 Z" fill="#f59e0b"></path>
+      <path d="M 100 20 C 55 20 40 65 40 120 C 40 175 50 198 100 198 C 150 198 160 175 160 120 C 160 65 145 20 100 20 Z" fill="#1e293b"></path>
+      <path d="M 100 80 C 70 80 60 110 60 145 C 60 180 75 192 100 192 C 125 192 140 180 140 145 C 140 110 130 80 100 80 Z" fill="#ffffff"></path>
+      <ellipse cx="83" cy="52" rx="13" ry="17" fill="#ffffff"></ellipse>
+      <ellipse cx="117" cy="52" rx="13" ry="17" fill="#ffffff"></ellipse>
+      <ellipse cx="86" cy="52" rx="5" ry="7" fill="#0f172a"></ellipse>
+      <ellipse cx="114" cy="52" rx="5" ry="7" fill="#0f172a"></ellipse>
+      <path d="M 80 62 C 80 62 100 58 120 62 C 122 72 110 84 100 84 C 90 84 78 72 80 62 Z" fill="#f59e0b"></path>
+    </svg>
+        <span>Linux SMA</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html"  data-i18n="nav_home">Inicio</a>
+        <a href="start.html"  data-i18n="nav_start">Empezando</a>
+        <a href="resources.html" class="active" data-i18n="nav_resources">Recursos</a>
+        <a href="news.html"  data-i18n="nav_news">Noticias</a>
+        <a href="flyer.html"  data-i18n="nav_flyer">Flyer / Reunión</a>
+      </div>
+      <div class="nav-controls">
+        <button id="langToggle" class="pill-btn" title="Switch Language / Cambiar Idioma">
+          🌐 <span id="langLabel">EN</span>
+        </button>
+        <button id="themeToggle" class="pill-btn" title="Cambiar tema claro/oscuro">
+          <span id="themeIcon">☀️</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-subnav">
+    <a href="index.html"  data-i18n="nav_home">Inicio</a>
+    <a href="start.html"  data-i18n="nav_start">Empezando</a>
+    <a href="resources.html" class="active" data-i18n="nav_resources">Recursos</a>
+    <a href="news.html"  data-i18n="nav_news">Noticias</a>
+    <a href="flyer.html"  data-i18n="nav_flyer">Flyer / Reunión</a>
+  </div>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="event-pill" data-i18n="res_badge">Enlaces, Distribuciones y Terminal</span>
+      <h1 data-i18n="res_title">Recursos útiles sobre Linux</h1>
+      <p class="lead" data-i18n="res_lead">
+        Sitios oficiales donde puedes aprender más, descargar distribuciones de Linux, obtener LibreOffice y consultar comandos básicos.
+      </p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="r_distros_t">Distribuciones de Linux recomendadas</h2>
+      </div>
+      <div class="bento-grid">
+        <div class="card col-4">
+          <div class="card-icon">U</div>
+          <h3>Ubuntu Desktop</h3>
+          <p data-i18n="r_ubuntu_d">La distribución que solemos instalar por su facilidad de uso, estabilidad (versiones LTS) y gran comunidad de soporte.</p>
+          <p style="margin-top: 12px;"><a href="https://ubuntu.com/download/desktop" target="_blank" rel="noopener">ubuntu.com/download →</a></p>
+        </div>
+
+        <div class="card col-4">
+          <div class="card-icon">MX</div>
+          <h3>MX Linux</h3>
+          <p data-i18n="r_mx_d">Alternativa ligera y muy estable recomendada por miembros de Linux SMA con casos de éxito comprobados rescatando laptops antiguas de pocos recursos.</p>
+          <p style="margin-top: 12px;"><a href="https://mxlinux.org/download-links/" target="_blank" rel="noopener">mxlinux.org →</a></p>
+        </div>
+
+        <div class="card col-4">
+          <div class="card-icon">M</div>
+          <h3>Linux Mint</h3>
+          <p data-i18n="r_mint_d">Muy popular entre quienes vienen de Windows por su diseño familiar, además de ofrecer ediciones ligeras para equipos antiguos.</p>
+          <p style="margin-top: 12px;"><a href="https://linuxmint.com/download.php" target="_blank" rel="noopener">linuxmint.com →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="bento-grid">
+        <div class="card col-5">
+          <div class="card-icon">📄</div>
+          <h3 data-i18n="r_office_t">LibreOffice (Alternativa gratuita a Microsoft Office)</h3>
+          <p data-i18n="r_office_d">
+            LibreOffice viene incluido en Ubuntu y es compatible con documentos de Word, Excel y PowerPoint. También puedes descargarlo gratis para Windows y Mac.
+          </p>
+          <p style="margin-top: 12px;"><a href="https://www.libreoffice.org/download/download-libreoffice/" target="_blank" rel="noopener">libreoffice.org →</a></p>
+        </div>
+
+        <div class="card col-7">
+          <div class="card-icon">&gt;_</div>
+          <h3 data-i18n="r_term_t">Instalar archivos .deb desde la Terminal</h3>
+          <p data-i18n="r_term_d">Algunos programas ofrecen descargas directas como archivos <code>.deb</code> (similares a los <code>.exe</code> de Windows). Puedes instalarlos abriendo la Terminal con estos comandos:</p>
+          
+          <p style="margin-top: 14px; font-size: 0.85rem;" data-i18n="cmd1_label">Actualizar la lista de paquetes y el sistema:</p>
+          <div class="terminal-box">
+            <div>
+              <span class="terminal-prompt">$</span>
+              <code id="cmd1" class="terminal-cmd">sudo apt update && sudo apt upgrade -y</code>
+            </div>
+            <button class="pill-btn" id="btn1" onclick="copyCommand('cmd1', 'btn1')">📋 <span data-i18n="copy_btn">Copiar</span></button>
+          </div>
+
+          <p style="margin-top: 14px; font-size: 0.85rem;" data-i18n="cmd2_label">Instalar un archivo .deb desde tu carpeta Descargas:</p>
+          <div class="terminal-box">
+            <div>
+              <span class="terminal-prompt">$</span>
+              <code id="cmd2" class="terminal-cmd">sudo apt install ~/Descargas/nombre-paquete.deb</code>
+            </div>
+            <button class="pill-btn" id="btn2" onclick="copyCommand('cmd2', 'btn2')">📋 <span data-i18n="copy_btn">Copiar</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="container">
+    <p data-i18n="footer_copy">&copy; 2026 Richard Trimble &bull; Actualizado por Richard Trimble y EMT</p>
+    <p data-i18n="footer_tux">Imagen de Tux por <a href="https://en.wikipedia.org/wiki/Tux_(mascot)" target="_blank" rel="noopener">Larry Ewing, Simon Budig y Garrett LeSage</a> (Wikipedia).</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

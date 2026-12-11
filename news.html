@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noticias • Linux SMA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <svg viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg" aria-label="Tux">
+      <ellipse cx="100" cy="210" rx="65" ry="12" fill="#64748b" opacity="0.4"></ellipse>
+      <path d="M 45 190 C 20 190 15 212 40 215 C 65 218 75 200 65 190 Z" fill="#f59e0b"></path>
+      <path d="M 155 190 C 180 190 185 212 160 215 C 135 218 125 200 135 190 Z" fill="#f59e0b"></path>
+      <path d="M 100 20 C 55 20 40 65 40 120 C 40 175 50 198 100 198 C 150 198 160 175 160 120 C 160 65 145 20 100 20 Z" fill="#1e293b"></path>
+      <path d="M 100 80 C 70 80 60 110 60 145 C 60 180 75 192 100 192 C 125 192 140 180 140 145 C 140 110 130 80 100 80 Z" fill="#ffffff"></path>
+      <ellipse cx="83" cy="52" rx="13" ry="17" fill="#ffffff"></ellipse>
+      <ellipse cx="117" cy="52" rx="13" ry="17" fill="#ffffff"></ellipse>
+      <ellipse cx="86" cy="52" rx="5" ry="7" fill="#0f172a"></ellipse>
+      <ellipse cx="114" cy="52" rx="5" ry="7" fill="#0f172a"></ellipse>
+      <path d="M 80 62 C 80 62 100 58 120 62 C 122 72 110 84 100 84 C 90 84 78 72 80 62 Z" fill="#f59e0b"></path>
+    </svg>
+        <span>Linux SMA</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html"  data-i18n="nav_home">Inicio</a>
+        <a href="start.html"  data-i18n="nav_start">Empezando</a>
+        <a href="resources.html"  data-i18n="nav_resources">Recursos</a>
+        <a href="news.html" class="active" data-i18n="nav_news">Noticias</a>
+        <a href="flyer.html"  data-i18n="nav_flyer">Flyer / Reunión</a>
+      </div>
+      <div class="nav-controls">
+        <button id="langToggle" class="pill-btn" title="Switch Language / Cambiar Idioma">
+          🌐 <span id="langLabel">EN</span>
+        </button>
+        <button id="themeToggle" class="pill-btn" title="Cambiar tema claro/oscuro">
+          <span id="themeIcon">☀️</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-subnav">
+    <a href="index.html"  data-i18n="nav_home">Inicio</a>
+    <a href="start.html"  data-i18n="nav_start">Empezando</a>
+    <a href="resources.html"  data-i18n="nav_resources">Recursos</a>
+    <a href="news.html" class="active" data-i18n="nav_news">Noticias</a>
+    <a href="flyer.html"  data-i18n="nav_flyer">Flyer / Reunión</a>
+  </div>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="event-pill" data-i18n="news_badge">Bitácora Comunitaria • Eventos y Crónicas</span>
+      <h1 data-i18n="news_title">Noticias y Reuniones de Linux SMA</h1>
+      <p class="lead" data-i18n="news_lead">
+        Crónicas de nuestras reuniones presenciales, avances del grupo y próximos encuentros en San Miguel de Allende.
+      </p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div id="dynamicNewsFeed" class="blog-feed">
+        <!-- Entrada 1: Primera Reunión 18 de Noviembre -->
+        <article class="blog-post" id="post-18-nov-2026">
+          <div class="blog-media">
+            <img src="assets/reunion-18-nov-2026.webp" alt="Primera reunión presencial de Linux SMA el 18 de noviembre de 2026" loading="lazy">
+          </div>
+          <div class="blog-caption" data-i18n="n1_caption">
+            Encuentro inaugural de Linux SMA en San Miguel de Allende (18 de noviembre de 2026).
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span class="blog-tag" data-i18n="n1_tag">Primera Reunión</span>
+              <span data-i18n="n1_date">18 de Noviembre, 2026 • San Miguel de Allende</span>
+            </div>
+            <h2 data-i18n="n1_title">Primera reunión presencial de Linux SMA: arrancamos comunidad en San Miguel de Allende</h2>
+            <p data-i18n="n1_p1">
+              El pasado <strong>18 de noviembre de 2026</strong> celebramos nuestra primera reunión presencial de <strong>Linux SMA</strong> en San Miguel de Allende, marcando el inicio formal de este espacio abierto para compartir experiencias y ayudar a usuarios cotidianos a aprovechar Linux.
+            </p>
+            <p data-i18n="n1_p2">
+              Durante la charla intercambiamos experiencias reales sobre la recuperación de laptops antiguas con distribuciones ligeras como <strong>MX Linux</strong> y <strong>Ubuntu</strong>, el soporte bilingüe (español e inglés) y la importancia de acercar el software libre sin barreras técnicas a cualquier persona interesada.
+            </p>
+            <p data-i18n="n1_p3">
+              Gracias a quienes asistieron e hicieron posible este primer encuentro. ¡Nos vemos en la próxima sesión del <strong>16 de diciembre</strong>!
+            </p>
+            <div style="margin-top: 20px;">
+              <a href="flyer.html" class="btn-secondary" data-i18n="n1_cta">Ver convocatoria para el 16 de Diciembre →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Entrada 2: Próximo evento 16 de Diciembre (Plantilla lista para futuras crónicas) -->
+        <article class="blog-post" id="post-16-dic-2026">
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span class="blog-tag" data-i18n="n2_tag">Próximo Evento</span>
+              <span data-i18n="n2_date">16 de Diciembre, 2026 • San Miguel de Allende</span>
+            </div>
+            <h2 data-i18n="n2_title">Segunda reunión abierta: diagnóstico de laptops y primeros pasos</h2>
+            <p data-i18n="n2_p1">
+              Para nuestra reunión de diciembre tendremos espacio para revisar laptops usadas, resolver dudas sobre instalación de Ubuntu o MX Linux y coordinar nuestros siguientes talleres.
+            </p>
+            <div style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px;">
+              <button class="btn-primary" onclick="downloadICS()" data-i18n="btn_ics">📅 Guardar en Calendario (.ics)</button>
+              <a href="flyer.html" class="btn-secondary" data-i18n="btn_flyer">🖨️ Ver Flyer Imprimible</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="container">
+    <p data-i18n="footer_copy">&copy; 2026 Richard Trimble &bull; Actualizado por Richard Trimble y EMT</p>
+    <p data-i18n="footer_tux">Imagen de Tux por <a href="https://en.wikipedia.org/wiki/Tux_(mascot)" target="_blank" rel="noopener">Larry Ewing, Simon Budig y Garrett LeSage</a> (Wikipedia).</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
